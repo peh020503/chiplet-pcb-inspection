@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 실행 중 생성되는 데이터 (촬영 이미지, 검사 결과)
+pcb_inspection_system/captured/
+pcb_inspection_system/results/
+pcb_inspection_system/work/
+pcb_inspection_system/stage_state.json
+pcb_inspection_system/external/rule_based/current/
+pcb_inspection_system/external/rule_based/output/
+pcb_inspection_system/external/alignment/bump_refs/
+pcb_inspection_system/external/align/bump_refs/
+*_measure_log.csv
+
+# 외부 의존성 (별도 설치)
+pcb_inspection_system/external/stage2/yolov5/
+
+# 압축 파일
+*.zip
+
+# KiCad 임시/백업 파일
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

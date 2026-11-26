@@ -1,0 +1,354 @@
+{
+  "version": 2,
+  "quadrant": "Q3",
+  "home_xy_mm": [
+    -15.0,
+    -15.0
+  ],
+  "start_offset_mm": [
+    -0.3,
+    0.3
+  ],
+  "saved_at": "2026-05-29 12:36:26",
+  "camera_mode": "LOW",
+  "camera_w": 1024,
+  "camera_h": 768,
+  "calib": "1024x768.npz",
+  "recipe_profile": "low_calib",
+  "pixel_to_mm_low": 0.01613,
+  "slots": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "targets": {
+    "1": {
+      "target_x": 311.0,
+      "target_y": 191.0,
+      "target_bbox_left": 262,
+      "target_bbox_top": 143,
+      "target_bbox_right": 360,
+      "target_bbox_bottom": 239,
+      "ohp_square_left": 262,
+      "ohp_square_top": 143,
+      "ohp_square_right": 360,
+      "ohp_square_bottom": 239,
+      "ohp_center_auto": false,
+      "ohp_center_quality": 1.0,
+      "ohp_center_method": "fixed-drag-center",
+      "target_frame_w": 1024,
+      "target_frame_h": 768,
+      "target_norm_x": 0.3037109375,
+      "target_norm_y": 0.24869791666666666,
+      "target_bbox_norm": [
+        0.255859375,
+        0.18619791666666666,
+        0.3515625,
+        0.3111979166666667
+      ],
+      "frame_w": 1024,
+      "frame_h": 768,
+      "target_camera_mode": "LOW",
+      "target_calib": "1024x768.npz",
+      "target_locked_v7": true,
+      "saved_at": "2026-05-29 12:35:51",
+      "v19_teach_target_center_lock": true,
+      "v19_build": "v19_teach_center_lock_tracking_0524",
+      "template_saved": true,
+      "template_x": 237.77458953857422,
+      "template_y": 252.5226535797119,
+      "template_offset_x": 37.77458953857422,
+      "template_offset_y": 37.522653579711914,
+      "template_center_estimated": true,
+      "template_bbox_left": 200,
+      "template_bbox_top": 215,
+      "template_bbox_right": 276,
+      "template_bbox_bottom": 291,
+      "template_drag_bbox_left": 210,
+      "template_drag_bbox_top": 233,
+      "template_drag_bbox_right": 258,
+      "template_drag_bbox_bottom": 275,
+      "template_frame_w": 1024,
+      "template_frame_h": 768,
+      "template_stage_x_mm": -9.536294359728338,
+      "template_stage_y_mm": -10.97440196800359,
+      "template_camera_mode": "LOW",
+      "template_calib": "1024x768.npz",
+      "template_quadrant": "Q3",
+      "template_v20_cross_lock": true,
+      "v20_build": "v20_c_template_cross_lock_0524"
+    },
+    "2": {
+      "target_x": 724.5,
+      "target_y": 189.0,
+      "target_bbox_left": 675,
+      "target_bbox_top": 141,
+      "target_bbox_right": 774,
+      "target_bbox_bottom": 237,
+      "ohp_square_left": 675,
+      "ohp_square_top": 141,
+      "ohp_square_right": 774,
+      "ohp_square_bottom": 237,
+      "ohp_center_auto": false,
+      "ohp_center_quality": 1.0,
+      "ohp_center_method": "fixed-drag-center",
+      "target_frame_w": 1024,
+      "target_frame_h": 768,
+      "target_norm_x": 0.70751953125,
+      "target_norm_y": 0.24609375,
+      "target_bbox_norm": [
+        0.6591796875,
+        0.18359375,
+        0.755859375,
+        0.30859375
+      ],
+      "frame_w": 1024,
+      "frame_h": 768,
+      "target_camera_mode": "LOW",
+      "target_calib": "1024x768.npz",
+      "target_locked_v7": true,
+      "saved_at": "2026-05-29 12:36:01",
+      "v19_teach_target_center_lock": true,
+      "v19_build": "v19_teach_center_lock_tracking_0524",
+      "template_saved": true,
+      "template_x": 649.3250675201416,
+      "template_y": 251.37526321411133,
+      "template_offset_x": 38.3250675201416,
+      "template_offset_y": 38.37526321411133,
+      "template_center_estimated": true,
+      "template_bbox_left": 611,
+      "template_bbox_top": 213,
+      "template_bbox_right": 687,
+      "template_bbox_bottom": 289,
+      "template_drag_bbox_left": 619,
+      "template_drag_bbox_top": 227,
+      "template_drag_bbox_right": 674,
+      "template_drag_bbox_bottom": 277,
+      "template_frame_w": 1024,
+      "template_frame_h": 768,
+      "template_stage_x_mm": -9.536294359728338,
+      "template_stage_y_mm": -10.97440196800359,
+      "template_camera_mode": "LOW",
+      "template_calib": "1024x768.npz",
+      "template_quadrant": "Q3",
+      "template_v20_cross_lock": true,
+      "v20_build": "v20_c_template_cross_lock_0524"
+    },
+    "3": {
+      "target_x": 315.5,
+      "target_y": 607.5,
+      "target_bbox_left": 267,
+      "target_bbox_top": 560,
+      "target_bbox_right": 364,
+      "target_bbox_bottom": 655,
+      "ohp_square_left": 267,
+      "ohp_square_top": 560,
+      "ohp_square_right": 364,
+      "ohp_square_bottom": 655,
+      "ohp_center_auto": false,
+      "ohp_center_quality": 1.0,
+      "ohp_center_method": "fixed-drag-center",
+      "target_frame_w": 1024,
+      "target_frame_h": 768,
+      "target_norm_x": 0.30810546875,
+      "target_norm_y": 0.791015625,
+      "target_bbox_norm": [
+        0.2607421875,
+        0.7291666666666666,
+        0.35546875,
+        0.8528645833333334
+      ],
+      "frame_w": 1024,
+      "frame_h": 768,
+      "target_camera_mode": "LOW",
+      "target_calib": "1024x768.npz",
+      "target_locked_v7": true,
+      "saved_at": "2026-05-29 12:36:10",
+      "v19_teach_target_center_lock": true,
+      "v19_build": "v19_teach_center_lock_tracking_0524",
+      "template_saved": true,
+      "template_x": 239.61671447753906,
+      "template_y": 666.6930713653564,
+      "template_offset_x": 37.61671447753906,
+      "template_offset_y": 37.693071365356445,
+      "template_center_estimated": true,
+      "template_bbox_left": 202,
+      "template_bbox_top": 629,
+      "template_bbox_right": 278,
+      "template_bbox_bottom": 705,
+      "template_drag_bbox_left": 213,
+      "template_drag_bbox_top": 641,
+      "template_drag_bbox_right": 260,
+      "template_drag_bbox_bottom": 689,
+      "template_frame_w": 1024,
+      "template_frame_h": 768,
+      "template_stage_x_mm": -9.536294359728338,
+      "template_stage_y_mm": -10.97440196800359,
+      "template_camera_mode": "LOW",
+      "template_calib": "1024x768.npz",
+      "template_quadrant": "Q3",
+      "template_v20_cross_lock": true,
+      "v20_build": "v20_c_template_cross_lock_0524"
+    },
+    "4": {
+      "target_x": 726.0,
+      "target_y": 603.5,
+      "target_bbox_left": 678,
+      "target_bbox_top": 556,
+      "target_bbox_right": 774,
+      "target_bbox_bottom": 651,
+      "ohp_square_left": 678,
+      "ohp_square_top": 556,
+      "ohp_square_right": 774,
+      "ohp_square_bottom": 651,
+      "ohp_center_auto": false,
+      "ohp_center_quality": 1.0,
+      "ohp_center_method": "fixed-drag-center",
+      "target_frame_w": 1024,
+      "target_frame_h": 768,
+      "target_norm_x": 0.708984375,
+      "target_norm_y": 0.7858072916666666,
+      "target_bbox_norm": [
+        0.662109375,
+        0.7239583333333334,
+        0.755859375,
+        0.84765625
+      ],
+      "frame_w": 1024,
+      "frame_h": 768,
+      "target_camera_mode": "LOW",
+      "target_calib": "1024x768.npz",
+      "target_locked_v7": true,
+      "saved_at": "2026-05-29 12:36:17",
+      "v19_teach_target_center_lock": true,
+      "v19_build": "v19_teach_center_lock_tracking_0524",
+      "template_saved": true,
+      "template_x": 651.193904876709,
+      "template_y": 664.080924987793,
+      "template_offset_x": 38.193904876708984,
+      "template_offset_y": 38.08092498779297,
+      "template_center_estimated": true,
+      "template_bbox_left": 613,
+      "template_bbox_top": 626,
+      "template_bbox_right": 689,
+      "template_bbox_bottom": 702,
+      "template_drag_bbox_left": 628,
+      "template_drag_bbox_top": 641,
+      "template_drag_bbox_right": 675,
+      "template_drag_bbox_bottom": 683,
+      "template_frame_w": 1024,
+      "template_frame_h": 768,
+      "template_stage_x_mm": -9.536294359728338,
+      "template_stage_y_mm": -10.97440196800359,
+      "template_camera_mode": "LOW",
+      "template_calib": "1024x768.npz",
+      "template_quadrant": "Q3",
+      "template_v20_cross_lock": true,
+      "v20_build": "v20_c_template_cross_lock_0524"
+    }
+  },
+  "bump_roi": {
+    "x1": 452,
+    "y1": 334,
+    "x2": 584,
+    "y2": 471,
+    "saved_profile": "low_calib",
+    "camera_mode": "LOW",
+    "calib": "1024x768.npz",
+    "frame_w": 1024,
+    "frame_h": 768,
+    "quadrant": "Q3",
+    "lock_mode": "V24_LOCKED_GRID_MODEL",
+    "locked_grid_points": [
+      [
+        462.56,
+        344.96
+      ],
+      [
+        518.0,
+        344.96
+      ],
+      [
+        573.44,
+        344.96
+      ],
+      [
+        462.56,
+        402.5
+      ],
+      [
+        518.0,
+        402.5
+      ],
+      [
+        573.44,
+        402.5
+      ],
+      [
+        462.56,
+        460.04
+      ],
+      [
+        518.0,
+        460.04
+      ],
+      [
+        573.44,
+        460.04
+      ]
+    ],
+    "grid_margin_ratio": 0.08,
+    "bump_design_mm": {
+      "B1": [
+        45.75,
+        45.75
+      ],
+      "B2": [
+        50.0,
+        45.75
+      ],
+      "B3": [
+        54.25,
+        45.75
+      ],
+      "B4": [
+        45.75,
+        50.0
+      ],
+      "B5": [
+        50.0,
+        50.0
+      ],
+      "B6": [
+        54.25,
+        50.0
+      ],
+      "B7": [
+        45.75,
+        54.25
+      ],
+      "B8": [
+        50.0,
+        54.25
+      ],
+      "B9": [
+        54.25,
+        54.25
+      ]
+    },
+    "ohp_bump_size_mm": [
+      1.0,
+      1.0
+    ],
+    "pcb_pad_size_mm": [
+      1.5,
+      1.5
+    ],
+    "detected_pads_on_teach": 0,
+    "created_at": "2026-05-29 12:36:24",
+    "note": "V24: C marker처럼 BUMP/PAD 3x3 영역을 고정 모델로 저장. 먼지/스크래치 후보 검출에 의해 B1~B9가 튀지 않음."
+  },
+  "template_dir": "C:\\jun\\pcb_inspection_system\\external\\alignment\\alignment_templates\\q3\\low_calib",
+  "note": "마커 얼라인 + 중앙 칩렛 3x3 bump 판정용 recipe. LOW/FINE 및 RAW/CALIB별로 따로 저장."
+}

@@ -1,0 +1,8 @@
+﻿opencv-python
+numpy
+pillow
+pyserial
+ultralytics
+pandas
+openpyxl
+matplotlib

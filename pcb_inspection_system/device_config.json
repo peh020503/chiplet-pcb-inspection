@@ -1,0 +1,9 @@
+﻿{
+  "CAM_ID": 1,
+  "PORT": "AUTO",
+  "camera_id": 1,
+  "port": "AUTO",
+  "baud": 115200,
+  "camera_auto_select": false,
+  "camera_candidates": [1]
+}

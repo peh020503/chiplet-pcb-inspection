@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "quadrant": "Q3",
+  "camera_mode": "LOW",
+  "camera_w": 1024,
+  "camera_h": 768,
+  "calib": "NONE",
+  "recipe_profile": "low_raw",
+  "bump_roi": {
+    "x1": 572,
+    "y1": 178,
+    "x2": 665,
+    "y2": 274,
+    "method": "q1_marker_transform_design",
+    "profile": "low_raw",
+    "camera_mode": "LOW",
+    "calib": "NONE",
+    "align_design_mm": {
+      "1": [
+        35.0,
+        35.0
+      ],
+      "2": [
+        65.0,
+        35.0
+      ],
+      "3": [
+        35.0,
+        65.0
+      ],
+      "4": [
+        65.0,
+        65.0
+      ]
+    },
+    "bump_design_mm": {
+      "B1": [
+        45.75,
+        45.75
+      ],
+      "B2": [
+        50.0,
+        45.75
+      ],
+      "B3": [
+        54.25,
+        45.75
+      ],
+      "B4": [
+        45.75,
+        50.0
+      ],
+      "B5": [
+        50.0,
+        50.0
+      ],
+      "B6": [
+        54.25,
+        50.0
+      ],
+      "B7": [
+        45.75,
+        54.25
+      ],
+      "B8": [
+        50.0,
+        54.25
+      ],
+      "B9": [
+        54.25,
+        54.25
+      ]
+    },
+    "ohp_align_outer_mm": [
+      6.6,
+      6.6
+    ],
+    "pcb_cross_length_mm": [
+      6.5,
+      6.5
+    ],
+    "ohp_bump_size_mm": [
+      1.3,
+      1.3
+    ],
+    "pcb_pad_size_mm": [
+      2.0,
+      2.0
+    ],
+    "detected_pads_on_teach": 7,
+    "saved_at": "2026-05-22 14:16:28",
+    "note": "7은 검사창만 저장. 실제 판정 기준은 Q1 KiCad A1~A4/B1~B9 설계좌표와 현재 4마커 비전 검출값으로 계산."
+  },
+  "saved_at": "2026-05-22 14:16:28"
+}
